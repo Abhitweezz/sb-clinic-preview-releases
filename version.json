@@ -1,15 +1,14 @@
 {
-  "versionCode": 9,
-  "versionName": "0.5.0-preview",
-  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.5.0-preview-b9/SB-Clinic-Preview-v0.5.0-preview.apk",
+  "versionCode": 11,
+  "versionName": "0.5.1-preview",
+  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.5.1-preview-b11/SB-Clinic-Preview-v0.5.1-preview.apk",
   "releaseDate": "2026-12-19",
-  "sha256": "ff50367a6cb3d0cabe20c551d37fa0bbf5f1c1e158d0a4c0a9de6425b5c601eb",
+  "sha256": "fa46787f5f4b7d44eafd42bce5bc215857f2ff6a8b4a2181a5756198b399dfc2",
   "changelog": [
-    "NEW: Android 17 Material 3 Expressive with MotionScheme spring physics & Shared-Axis tab animations",
-    "NEW: True AGSL GPU 3D Liquid Glass bevels, Pure OLED crystal depth & dual-color flowing hero wave",
-    "NEW: Medical Pull-to-Refresh Character Picker (4 M3 shapes + 10 cute medical pixel characters)",
-    "NEW: Full-Screen Thematic OTA Updater Page with PackageInstaller.Session API & ON_RESUME checks",
-    "FIX: OPD Protocol Templates full-screen overlay & Back gesture, plus crystal-clear Swipe Confirm/Decline",
-    "PERF: Improve stability and performance — reduced Native Heap & heat, warmed tabs, auto cache cleanup & Play Protect fixes"
+    "NEW: Crystal-clear water-lens Liquid Glass across Light, Midnight & Pure OLED — milky borders removed & floating bottom pill refraction refined",
+    "NEW: Instant zero-wait Full-Screen OTA Updater with KB-level background checks & structured emoji changelog",
+    "NEW: Redesigned adaptive 'Designed by Abhijeet Biswas' card with live flowing wave, 4 minimalist App Icons & unique per-character refresh animations",
+    "FIX: Distinct Sunny, Cookie & Flower expressive shapes; Heart Pulse lub-dub beat in place; clean Walk-in Rx defaults & single Voice button; live 5,482 drug count",
+    "PERF: Eliminated idle 120Hz GPU redraw loops for cooler thermals, lower battery drain, smoother mid-range scrolling & automatic old APK cache cleanup"
   ]
 }
