@@ -1,0 +1,12 @@
+{
+  "versionCode": 8,
+  "versionName": "0.4.0-preview",
+  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.4.0-preview-b8/SB-Clinic-Preview-v0.4.0-preview.apk",
+  "releaseDate": "2026-12-19",
+  "sha256": "3795263d48f25402e23f259b62b9d2b19728fef7e900ec4fc0de885a81d68529",
+  "changelog": [
+    "Visual & UI overhaul",
+    "New Rx Desk with Booking ID parity",
+    "Bug fixes & performance polish"
+  ]
+}
