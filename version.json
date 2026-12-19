@@ -1,17 +1,17 @@
 {
-  "versionCode": 13,
-  "versionName": "0.6.0-preview",
-  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.6.0-preview-b13/SB-Clinic-Preview-v0.6.0-preview.apk",
+  "versionCode": 14,
+  "versionName": "0.6.1-preview",
+  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.6.1-preview-b14/SB-Clinic-Preview-v0.6.1-preview.apk",
   "releaseDate": "2026-12-19",
-  "sha256": "1e003748aa56a8c5e9f88bc4a5c9a67ec17960a7383f584ac94f293449d64dcf",
+  "sha256": "9a53d7f154d53a96b1d305b8d3d210c2b5147210805aa14d7a6acba06122f2c5",
   "changelog": [
-    "NEW: Upgraded to AndroidLiquidGlass 2.0.2 and MaterialKolor 6.1.0 with frosted Light mode and 3D glass edges",
-    "NEW: Added built-in App Lock (Numeric PIN, Alphanumeric Password, and Fingerprint) that locks on screen lock or app close",
-    "NEW: Added Active Devices list in Security with device name, device ID, and remote sign-out",
-    "NEW: Redesigned 4 App Icons and added unique animations for all 10 pixel refresh characters, including a cracking Rx pill and beating heart",
-    "FIX: Removed System theme mode, cleaned up Light mode card boxes, and restored rotating Settings icons",
-    "FIX: Update checker now tries 3 fallback endpoints and shows clear network or firewall errors instead of Up to Date",
-    "STABILITY: Improved overall app stability, lock state handling, and frame pacing across devices",
-    "PERF: Separated static glass backdrop from live animations to reduce phone heating and typing lag on Rx Desk"
+    "NEW: Unified the entire app onto Haze 2.2.0 (Glass + Blur + Android 17 native backdrop) with Compose BOM 2026.12.00 and Lucide 1.94.0 icons",
+    "NEW: All 5 App Icons now use the official SB Clinic Crest across Obsidian, Porcelain, Crystal, Amber, and Classic finishes",
+    "NEW: Expanded Settings Quick Controls to 8 one-tap toggles, redesigned Doctor Profile, and added persistent diagnostic logging with Start/Stop recording",
+    "FIX: App Lock now triggers Fingerprint automatically first on phone unlock and falls back to PIN/Password only on cancel or failure",
+    "FIX: Fixed square '+' button in Serene Minimal & Material 3, single-tap pill jitter, tab switch lag, Settings sub-page background bleed, and Admin & Logs accent color",
+    "FIX: Stacked WhatsApp Mobile and Email full-width on Rx Desk, removed duplicate QR card from Clinic, and made the 5,482 medicine lookup compact by default",
+    "STABILITY: Eliminated 24-FPS Liquid Glass lag on Settings and scrolling screens while keeping all rotating animations active",
+    "PERF: Reduced GPU blur overhead and improved frame pacing, battery temperature, and swipe/refresh responsiveness"
   ]
 }
