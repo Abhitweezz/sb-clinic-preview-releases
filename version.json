@@ -1,17 +1,20 @@
 {
-  "versionCode": 14,
-  "versionName": "0.6.1-preview",
-  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.6.1-preview-b14/SB-Clinic-Preview-v0.6.1-preview.apk",
-  "releaseDate": "2026-12-19",
-  "sha256": "9a53d7f154d53a96b1d305b8d3d210c2b5147210805aa14d7a6acba06122f2c5",
+  "versionCode": 16,
+  "versionName": "0.6.2-preview",
+  "apkUrl": "https://github.com/Abhitweezz/sb-clinic-preview-releases/releases/download/v0.6.2-preview-b16/SB-Clinic-Preview-v0.6.2-preview.apk",
+  "releaseDate": "2026-12-20",
+  "sha256": "aee8115b01296581e56f90b15de8b02028cee6e02768eeefeb31de7878bf02f1",
   "changelog": [
-    "NEW: Unified the entire app onto Haze 2.2.0 (Glass + Blur + Android 17 native backdrop) with Compose BOM 2026.12.00 and Lucide 1.94.0 icons",
-    "NEW: All 5 App Icons now use the official SB Clinic Crest across Obsidian, Porcelain, Crystal, Amber, and Classic finishes",
-    "NEW: Expanded Settings Quick Controls to 8 one-tap toggles, redesigned Doctor Profile, and added persistent diagnostic logging with Start/Stop recording",
-    "FIX: App Lock now triggers Fingerprint automatically first on phone unlock and falls back to PIN/Password only on cancel or failure",
-    "FIX: Fixed square '+' button in Serene Minimal & Material 3, single-tap pill jitter, tab switch lag, Settings sub-page background bleed, and Admin & Logs accent color",
-    "FIX: Stacked WhatsApp Mobile and Email full-width on Rx Desk, removed duplicate QR card from Clinic, and made the 5,482 medicine lookup compact by default",
-    "STABILITY: Eliminated 24-FPS Liquid Glass lag on Settings and scrolling screens while keeping all rotating animations active",
-    "PERF: Reduced GPU blur overhead and improved frame pacing, battery temperature, and swipe/refresh responsiveness"
+    "NEW: Migrated to chrome-only Kyant Backdrop 2.0.2 + Shapes 1.2.1 with crisp rainbow dispersion & OLED prism specular rim on the bottom pill dock and '+' button",
+    "NEW: Added single hardware-accelerated backdrop blur behind Settings & sub-pages with zero inner-card blur and soft frosted veil",
+    "NEW: Redesigned Rx Desk patient picker into sleek 14.dp frosted mini-cards and unified Consultation Mode & Gender chips with soft tinted frosted glass",
+    "NEW: Added tactile spring transitions across Settings sub-pages, QuickToggleTile, and glass chips",
+    "FIX: Top bar logo-only click target with cutout-safe padding and direct back navigation to the originating tab",
+    "FIX: Bottom pill dock and '+' button now share the exact same glass recipe and matching Capsule/CircleShape clip with zero double-round artifact",
+    "FIX: PatientsScreen \"5 Total\" chip stays single-line, subtitle fits cleanly without clipping, and \"View Report\" pill wraps in FlowRow",
+    "FIX: Splash screen, Beta Disclaimer, auth, and navigation state now persist across orientation changes with a pinned Continue button in landscape",
+    "FIX: Resolved both Android Lint errors (VIBRATE permission and Credential Manager asset_statements)",
+    "PERF: Removed Haze 2.2.0 and all per-card live blur passes for cooler thermals and silky scrolling",
+    "STABILITY: Fixed 120Hz LTPO refresh rate detection so jank thresholds remain accurate on adaptive displays"
   ]
 }
